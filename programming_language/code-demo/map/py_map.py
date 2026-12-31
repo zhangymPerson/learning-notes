@@ -81,7 +81,6 @@ def toJson():
     map = json.loads(strs)
     print(map['2.1'])
 
-    return
 
 
 def loop():
@@ -99,7 +98,7 @@ def loop():
         print(key+':'+str(map[key]))
     print(splitStr)
     # 方式二：
-    for key in map.keys():
+    for key in map:
         print(key+':'+str(map[key]))
     print(splitStr)
     # 遍历 value

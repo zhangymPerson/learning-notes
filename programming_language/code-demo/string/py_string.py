@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- coding=utf-8 -*-
 
 # https://www.runoob.com/python3/python3-string.html
 
@@ -36,11 +35,11 @@ def now():
 print(now())
 
 
-class Task(object):
+class Task:
     """docstring for Task."""
 
     def __init__(self, arg):
-        super(Task, self).__init__()
+        super().__init__()
         self.arg = arg
 
     # 字符串拼接

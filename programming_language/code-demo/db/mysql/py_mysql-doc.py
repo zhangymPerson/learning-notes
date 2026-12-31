@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_mysql-doc.py
 @desc : 脚本运行方式 [python3 py_mysql-doc.py -h]
@@ -239,7 +238,7 @@ def all_table(db, db_name):
     print()
     print("## 单个表结构说明")
     # 获取表名创建文档
-    for table_name in tables.keys():
+    for table_name in tables:
         get_table(db, db_name, table_name)
 
 

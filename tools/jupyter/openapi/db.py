@@ -1,7 +1,7 @@
 import pymysql
 
 
-class DB():
+class DB:
     """
     类的作用是:
         获取 mysql 连接

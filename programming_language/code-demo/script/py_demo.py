@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 '''
 @file : py-demo.py
 @desc : 脚本运行方式 [python3 py-demo.py]

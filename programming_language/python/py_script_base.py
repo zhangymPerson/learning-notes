@@ -4,6 +4,7 @@
 python 脚本的基本模板
 """
 import logging
+
 LOG_FORMAT = "%(asctime)s - %(levelname)s - %(message)s"  # 日志格式化输出
 DATE_FORMAT = "%m/%d/%Y %H:%M:%S %p"  # 日期格式
 # 配置脚本日志记录文件，可取消

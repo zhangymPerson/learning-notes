@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : send_kafka.py
 @desc : 脚本运行方式 [python3 send_kafka.py]
@@ -8,8 +7,9 @@
 @auth : danao
 @version : 1.0
 """
-from kafka import KafkaConsumer
 import logging
+
+from kafka import KafkaConsumer
 
 # 配置日志
 logging.basicConfig(level=logging.INFO,

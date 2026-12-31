@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_getapi.py
 @desc : 脚本运行方式 [python3 py_getapi.py]
@@ -8,10 +7,11 @@
 @auth : danao
 @version : 1.0
 """
-import requests
+import argparse
 import json
 import os
-import argparse
+
+import requests
 
 
 def get_openapi_json(url, file_name):

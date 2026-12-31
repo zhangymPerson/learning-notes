@@ -10,7 +10,7 @@ def setCurd():
     print("set = ", keys)
 
     # 会自动去重
-    setOne = {1, 2, 'a', 'a', 'b', 'c', 'cc'}
+    setOne = {1, 2, 'a', 'b', 'c', 'cc'}
     print(setOne)
     # 转json
     # json.dumps(setOne)
@@ -37,7 +37,7 @@ def setCurd():
 
 def setMethod():
     # 用 {} 创建集合
-    setOne = {1, 2, 'a', 'a', 'b'}  # 会自动去重的到 {1， 2， 'a', 'b'}
+    setOne = {1, 2, 'a', 'b'}  # 会自动去重的到 {1， 2， 'a', 'b'}
     # 用 set() 函数创建集合
     setTwo = set([2, 3, 'b', 'b', 'c'])  # 将列表转换成集合的过程中会去重得到 {2, 3, 'b','c'}
 

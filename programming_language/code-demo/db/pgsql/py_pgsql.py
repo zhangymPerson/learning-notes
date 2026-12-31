@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_pgsql.py
 @desc : 脚本运行方式 [python3 py_pgsql.py]
@@ -9,9 +8,11 @@
 @version : 1.0
 """
 
+import logging
+
 import psycopg2
 import psycopg2.extras
-import logging
+
 # 配置日志
 logging.basicConfig(level=logging.INFO,
                     format='[%(asctime)s-%(name)s][%(filename)s:%(lineno)d][%(funcName)s][%(levelname)s]%(message)s',
@@ -19,7 +20,7 @@ logging.basicConfig(level=logging.INFO,
 logger = logging.getLogger(__name__)
 
 
-class DB():
+class DB:
     """
     类的作用是:
         构造一个连接
@@ -145,14 +146,14 @@ order by
     if len(results) < 1:
         return
     print(f"- **{table_name}**")
-    print("")
+    print()
     print("  |id|字段名|字段类型|字段备注|")
     print("  |---|---|---|---|")
     i = 1
     for row in results:
         print(f"  |{i}|{row[1]}|{row[2]}|{row[6]}|")
         i = i+1
-    print("")
+    print()
 
 
 def get_all_table(cur):

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_curl_change.py
 @desc : 脚本运行方式 [python3 py_curl_change.py]
@@ -9,12 +8,14 @@
 @version : 1.0
 """
 
+import logging
+import os
+import sys
+from pathlib import Path
+
 import pyperclip
 import yaml
-from pathlib import Path
-import sys
-import os
-import logging
+
 # 配置日志
 logging.basicConfig(level=logging.INFO,
                     format='[%(asctime)s-%(name)s][%(filename)s:%(lineno)d][%(funcName)s][%(levelname)s]%(message)s',
@@ -90,7 +91,7 @@ def main(run: bool):
         print(command_str)
         if run:
             logger.info(f"curl = \n{command_str}")
-            print("")
+            print()
             print("执行结果:")
             # 执行命令
             logging.debug(f"command_str = {command_str}")

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_compare.py
 @desc : 脚本运行方式 [python3 py_compare.py]
@@ -9,11 +8,12 @@
 @version : 1.0
 """
 
-import os
-import difflib
 import argparse
-import yaml
+import difflib
+import os
 from pathlib import Path
+
+import yaml
 
 DEFAULT_IGNORE_FILE = ".fileignore.yaml"
 
@@ -45,7 +45,7 @@ def load_ignore_patterns(config_path=None):
                         }
                     print(f"警告：配置文件格式错误 {loc}")
             except Exception as e:
-                print(f"加载配置文件错误 {loc}: {str(e)}")
+                print(f"加载配置文件错误 {loc}: {e!s}")
             break
 
     print("使用默认忽略配置（无规则）")

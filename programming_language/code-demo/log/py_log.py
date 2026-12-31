@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 '''
 @file : py-log.py
 @desc : 脚本运行方式 [python3 py-log.py]
@@ -11,6 +10,7 @@
 
 
 import logging
+
 # 日志格式化输出
 LOG_FORMAT = "%(asctime)s-[%(filename)s:%(lineno)d]-[%(levelname)s]:%(message)s"
 # 日期格式

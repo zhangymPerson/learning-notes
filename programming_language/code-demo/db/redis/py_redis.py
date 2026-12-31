@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 '''
 @file : py-redis.py
 @desc : 脚本运行方式 [python3 py-redis.py]
@@ -11,6 +10,7 @@
 
 import argparse
 import os
+
 import yaml
 from redis import Redis
 
@@ -63,7 +63,6 @@ def do_task(redis_client):
     print("执行任务...")
     try:
         print("正在执行任务...")
-        pass
     except Exception as e:
         print(f"执行任务时出现错误: {e}")
     print("任务完成.")

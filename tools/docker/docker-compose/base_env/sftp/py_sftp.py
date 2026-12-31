@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 """
 @file : py_sftp.py
 @desc : 脚本运行方式 [python3 py_sftp.py]

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- encoding: utf-8 -*-
 '''
 @file : py-mysql.py
 @desc : 脚本运行方式 [python3 py-mysql.py]
@@ -28,7 +27,7 @@ def is_empty(obj):
     return False
 
 
-class DB():
+class DB:
     """
     类的作用是:
         获取 mysql 连接

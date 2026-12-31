@@ -4,7 +4,7 @@ import sys
 import time
 
 
-class Task(object):
+class Task:
     """
     脚本的主要功能是:
 
@@ -16,7 +16,7 @@ class Task(object):
     """
 
     def __init__(self):
-        super(Task, self).__init__()
+        super().__init__()
 
     def input(self, msg):
         """
