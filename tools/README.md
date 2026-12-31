@@ -4,6 +4,8 @@
 
 ## 目录
 
+- [ai](./ai/README.md)
+
 - [AndroidStudio](./AndroidStudio/README.md)
 
 - [browser](./browser/README.md)
