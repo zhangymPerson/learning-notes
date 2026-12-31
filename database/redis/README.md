@@ -2,6 +2,12 @@
 
 ## 目录
 
+- [redis_command.md](./redis_command.md)
+
+- [redis_info.md](./redis_info.md)
+
+- [redis_init.md](./redis_init.md)
+
 ## 其他
 
 - Redis 介绍

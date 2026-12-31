@@ -7,5 +7,5 @@
 - [Hive常用sql.md](./Hive常用sql.md)
 - [Hive简介.md](./Hive简介.md)
 - [Hive配置.md](./Hive配置.md)
-- [HIve面试.md](./HIve面试.md)
+- [Hive面试.md](./Hive面试.md)
 - [数据仓库.md](./数据仓库.md)

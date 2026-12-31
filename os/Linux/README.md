@@ -4,17 +4,20 @@
 
 ## 目录
 
+- [base.md](./base.md)
 - [Linux 磁盘相关.md](./Linux磁盘相关.md)
 - [Linux-firewall.md](./Linux-firewall.md)
 - [linux-ip.md](./linux-ip.md)
 - [Linux-namespace.md](./Linux-namespace.md)
 - [Linux-进程.md](./Linux-进程.md)
+- [linux-file.md](./linux-file.md)
 - [Linux_awk.md](./Linux_awk.md)
 - [Linux_sed.md](./Linux_sed.md)
 - [Linux 下磁盘扩容.md](./Linux下磁盘扩容.md)
 - [Linux 常用命令.md](./Linux常用命令.md)
 - [LVM 相关笔记.md](./LVM相关笔记.md)
 - [RAID(磁盘阵列)相关笔记.md](<./RAID(磁盘阵列)相关笔记.md>)
+- [wsl.md](./wsl.md)
 - [yum.md](./yum.md)
 - [线程的概念.md](./线程的概念.md)
 

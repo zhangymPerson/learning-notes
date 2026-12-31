@@ -4,6 +4,8 @@
 
 - [返回](../README.md)
 
+- [check_server](./check_server/)
+
 - [shell 基础](./Shell基础.md)
 
 - [查找关闭进程脚本](./kill_process.md)

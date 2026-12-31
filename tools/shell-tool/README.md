@@ -2,6 +2,8 @@
 
 - [返回](../README.md)
 
+- [iterm.md](./iterm.md)
+
 - [powershell](./powershell.md)
 
 - [xshell](./xshell.md)

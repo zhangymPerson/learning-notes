@@ -4,6 +4,8 @@
 
 ## 目录
 
+- [dbeaver.md](./dbeaver.md)
+
 - [mycat.md](./mycat.md)
 
 - [transaction.md](./transaction.md)
@@ -15,6 +17,8 @@
 - [mongodb](./mongodb/)
 
 - [mysql](./mysql/)
+
+- [postgresql](./postgresql/)
 
 - [redis](./redis/)
 

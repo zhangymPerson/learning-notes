@@ -6,6 +6,10 @@
 
 # 项目目录
 
+## [Architectural_Design (架构设计)](./architectural_design/README.md)
+
+- 架构设计相关笔记，包括设计模式、微服务、分布式系统等
+
 ## [BigData （大数据）](./big_data/README.md)
 
 - 这部分主要是在工作使用过的大数据组件，使用过程中问题记录，主要使用过 Hadoop 和 Hive,还有 es
@@ -18,6 +22,10 @@
 
 - 主要是日常工作中，关于 mysql 的使用记录和 mongo 这两个数据库的使用记录
 
+## [Doc (文档模板)](./doc/README.md)
+
+- 各种文档模板，包括 Markdown、AsciiDoc、开发文档和接口文档模板等
+
 ## [github_progect（优秀 github 项目）](./github_progect/README.md)
 
 - 优秀的 github 项目记录和 GitHub 使用心得等
@@ -26,11 +34,19 @@
 
 ## [Interview（面试相关）](./interview/README.md)
 
+## [LLM (大语言模型)](./llm/README.md)
+
+- 大语言模型相关的学习和使用记录
+
 ## [OS (操作系统)](./os/README.md)
 
 ## [Picture(配图)](./picture/README.md)
 
 ## [programming-language（编程语言）](./programming_language/README.md)
+
+## [Test (测试)](./test/README.md)
+
+- 测试相关的笔记，包括 mock、单元测试和测试框架等
 
 ## [Tools(常用编程工具)](./tools/README.md)
 

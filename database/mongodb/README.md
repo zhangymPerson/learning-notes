@@ -2,13 +2,17 @@
 
 ## 目录
 
-- [mongdb 安装使用.md](./mongdb安装使用.md)
+- [docker_mongo.md](./docker_mongo.md)
 
-- [mongodb-privilege.md](./mongodb-privilege.md)
+- [mongdb_init.md](./mongdb_init.md)
 
-- [mongodb-sql.md](./mongodb-sql.md)
+- [mongo_script.md](./mongo_script.md)
 
 - [mongodb.md](./mongodb.md)
+
+- [mongodb_privilege.md](./mongodb_privilege.md)
+
+- [mongodb_sql.md](./mongodb_sql.md)
 
 ## 其他
 

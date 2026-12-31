@@ -4,6 +4,8 @@
 
 - [返回](../README.md)
 
+- [idea-start.md](./idea-start.md)
+
 - [idea-svn.md](./idea-svn.md)
 
 - [idea-tool.md](./idea-tool.md)

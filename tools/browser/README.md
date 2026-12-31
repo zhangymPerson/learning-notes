@@ -4,6 +4,8 @@
 
 ## 目录
 
+- [browser_debug.md](./browser_debug.md)
+
 ## 其他
 
 ## 谷歌浏览器/edge 插件
@@ -42,7 +44,7 @@
 
   浏览器的快捷键查看方式 `shift + /`
 
-  快捷键使用方式 ![vimium插件快捷键](../Picture/vimium-key.png)
+  快捷键使用方式 ![vimium插件快捷键](../../picture/vimium-key.png)
 
   问题：chrome 下的 vimium 使用时，有时候会聚集到编辑框里，这时 vimium 的设定键位会失效
 

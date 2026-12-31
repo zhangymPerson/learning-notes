@@ -4,6 +4,14 @@
 
 - [返回](../README.md)
 
+- [git-提交注释规范.md](./git-提交注释规范.md)
+
+- [git-文件过滤.md](./git-文件过滤.md)
+
+- [git_conf.md](./git_conf.md)
+
+- [git基本命令.md](./git基本命令.md)
+
 ## 其他
 
 - 学习网站
@@ -12,11 +20,11 @@
 
 ## git 结构图
 
-![git的各个存储位置图](../../Picture/git%E7%9A%84%E5%90%84%E4%B8%AA%E5%AD%98%E5%82%A8%E4%BD%8D%E7%BD%AE%E5%9B%BE.png)
+![git的各个存储位置图](../../picture/git%E7%9A%84%E5%90%84%E4%B8%AA%E5%AD%98%E5%82%A8%E4%BD%8D%E7%BD%AE%E5%9B%BE.png)
 
 ## git 相关命令
 
-![git命令](../../Picture/git%E5%91%BD%E4%BB%A4.png)
+![git命令](../../picture/git%E5%91%BD%E4%BB%A4.png)
 
 - [git 使用教程](https://github.com/firstcontributions/first-contributions/blob/master/README.md)
 

@@ -2,6 +2,14 @@
 
 > python 项目结构 打包 发布的简单介绍
 
+## 目录
+
+- [返回](../README.md)
+
+- [python-project.md](./python-project.md)
+
+- [demo](./demo/README.md)
+
 ## python 项目结构
 
 - 常用的项目结构

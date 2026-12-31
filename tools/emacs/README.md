@@ -4,6 +4,10 @@
 
 - [返回](../README.md)
 
+- [spacemacs.md](./spacemacs.md)
+
+- [win-emacs.md](./win-emacs.md)
+
 - **[emacs 国内社区](https://emacs-china.org/)**
 
 - 使用教程

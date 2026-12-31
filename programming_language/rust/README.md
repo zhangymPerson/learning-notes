@@ -4,6 +4,8 @@
 
 - [返回](../README.md)
 
+- [rust_command.md](./rust_command.md)
+
 ## 其他
 
 - rust 程序语言设计

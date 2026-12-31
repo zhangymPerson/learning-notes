@@ -5,6 +5,8 @@
 - [返回总目录](../../README.md#项目目录)
 - [返回大数据目录](../README.md)
 - [基础介绍.md](./基础介绍.md)
+- [docker_elasticsearch.md](./docker_elasticsearch.md)
+- [es-api.md](./es-api.md)
 
 ## 其他
 
@@ -65,7 +67,7 @@
 
 - 需要 nodejs 环境的支持
 
-  [安装 nodejs](../../programming-language/JavaScript/node/nodejs.md)
+  [安装 nodejs](../../programming_language/javascript/node/nodejs.md)
 
 - 安装 nodejs 的一个构建工具 `grunt`
 

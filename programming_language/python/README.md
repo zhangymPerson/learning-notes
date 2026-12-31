@@ -4,6 +4,20 @@
 
 - [返回](../README.md)
 
+- [conda](./conda/README.md)
+
+- [project](./project/README.md)
+
+- [Python在linux下配置tab提示.md](./Python在linux下配置tab提示.md)
+
+- [Python基础.md](./Python基础.md)
+
+- [python_script.md](./python_script.md)
+
+- [python包管理.md](./python包管理.md)
+
+- [python问题积累.md](./python问题积累.md)
+
 ## 其他
 
 ## 学习网站

@@ -11,6 +11,7 @@
 - [powershell_script_log.ps1](./powershell_script_log.ps1)
 - [windows-script.md](./windows-script.md)
 - [windows 下常用快捷键](./windows下常用快捷键)
+- [winget.md](./winget.md)
 
 ## 其他
 

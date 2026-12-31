@@ -4,6 +4,10 @@
 
 ## 目录
 
+- [English.md](./English.md)
+
+- [variable-word.md](./variable-word.md)
+
 ## 其他
 
 - 说明
@@ -12,7 +16,9 @@
 
 ## [目录](https://github.com/zhangymPerson/learning-notes/tree/master/programming-language)
 
-- [C/C++](./C-C++/README.md)
+- [C/C++](./c_c++/README.md)
+
+- [code-demo](./code-demo/README.md)
 
 - [compare](./compare/README.md)
 
@@ -20,17 +26,19 @@
 
 - [html](./html/README.md)
 
-- [Java](./Java/README.md)
+- [Java](./java/README.md)
 
-- [JavaScript](./JavaScript/README.md)
+- [JavaScript](./javascript/README.md)
 
 - [kotlin](./kotlin/README.md)
 
-- [Python](./Python/README.md)
+- [php](./php/README.md)
 
-- [Rust](./Rust/README.md)
+- [Python](./python/README.md)
 
-- [Shell](./Shell/README.md)
+- [Rust](./rust/README.md)
+
+- [Shell](./shell/README.md)
 
 - [api - 各种语言的 API 在线查看](http://tool.oschina.net/apidocs)
 

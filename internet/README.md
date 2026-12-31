@@ -4,7 +4,11 @@
 
 ## 目录
 
-- [api_design.md](./api_design.md)
+- [api_design.md](./openapi/api_design.md)
+
+- [openapi](./openapi/README.md)
+
+- [script](./script/README.md)
 
 - [cookie-session.md](./cookie-session.md)
 
